@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+*.log
+
+# Personal bills and data files never belong in the repository
+*.pdf
+*.xlsx
+*.csv
+bills-data*.json
+*-backups/
+.env*

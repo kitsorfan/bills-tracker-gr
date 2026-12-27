@@ -1,0 +1,101 @@
+{
+  "name": "bills-tracker-gr",
+  "productName": "Bills Tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop app for Greek household bills: electricity, water, fuel, internet and mobile, in one local JSON file. Greek and English.",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "dump-pdf": "tsx scripts/dump-pdf-text.ts",
+    "dist:win": "electron-vite build && electron-builder --win",
+    "dist:linux": "electron-vite build && electron-builder --linux"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "echarts": "^6.1.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "electron-winstaller@5.4.0": true
+  },
+  "author": "kitsorfan",
+  "build": {
+    "appId": "io.github.kitsorfan.bills-tracker-gr",
+    "productName": "Bills Tracker",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "node_modules/pdfjs-dist/**"
+    ],
+    "extraResources": [
+      {
+        "from": "demo",
+        "to": "demo",
+        "filter": [
+          "demo-data.json"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico",
+      "executableName": "bills-tracker-gr"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Bills Tracker",
+      "artifactName": "BillsTracker-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "BillsTracker-Portable-${version}.${ext}"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Office",
+      "icon": "build/icon.png",
+      "executableName": "bills-tracker-gr",
+      "maintainer": "kitsorfan <kitsorfan@users.noreply.github.com>",
+      "synopsis": "Greek household bills in one local file",
+      "artifactName": "bills-tracker-${version}-${arch}.${ext}"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kitsorfan/bills-tracker-gr.git"
+  }
+}

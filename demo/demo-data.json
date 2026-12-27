@@ -1,0 +1,2535 @@
+{
+  "format": "bills-tracker",
+  "schemaVersion": 2,
+  "createdAt": "2026-12-01T00:00:00.000Z",
+  "updatedAt": "2026-12-01T00:00:00.000Z",
+  "properties": [
+    {
+      "id": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "name": "Το σπίτι μου",
+      "areaM2": 80
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "734a7eb0-751f-4950-98ef-04d676306802",
+      "name": "Το αυτοκίνητό μου",
+      "fuelType": "Βενζίνη",
+      "tankLitres": 45
+    }
+  ],
+  "electricity": [
+    {
+      "id": "9d6f3ae8-9e60-4eb1-9ece-e1c6d22577b7",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2024-08-04",
+      "dueDate": "2024-08-25",
+      "periodStart": "2024-07-05",
+      "periodEnd": "2024-07-25",
+      "kwh": 155,
+      "kwhDay": 101,
+      "kwhNight": 54,
+      "priceDayA": 0.087,
+      "priceNightA": 0.086,
+      "charges": {
+        "energyDay": 8.79,
+        "energyNight": 4.64,
+        "fixed": 3.33,
+        "regulated": 7.75,
+        "misc": 0.42,
+        "municipal": 10.4,
+        "adjustments": -0.67,
+        "vat": 1.46
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 36.12,
+      "payment": {
+        "status": "paid",
+        "date": "2024-08-19"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "f08c622e-ac15-4126-82c3-2a67ab10fe1b",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2024-08-31",
+      "dueDate": "2024-09-21",
+      "periodStart": "2024-07-25",
+      "periodEnd": "2024-08-23",
+      "kwh": 194,
+      "kwhDay": 144,
+      "kwhNight": 50,
+      "priceDayA": 0.08,
+      "priceNightA": 0.072,
+      "charges": {
+        "energyDay": 11.52,
+        "energyNight": 3.6,
+        "fixed": 4.83,
+        "regulated": 9.04,
+        "misc": 0.52,
+        "municipal": 15.08,
+        "adjustments": -0.76,
+        "vat": 1.72
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 45.55,
+      "payment": {
+        "status": "paid",
+        "date": "2024-09-11"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "a741f551-e77a-44f4-bb89-2f133180d008",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2024-09-30",
+      "dueDate": "2024-10-21",
+      "periodStart": "2024-08-23",
+      "periodEnd": "2024-09-24",
+      "kwh": 250,
+      "kwhDay": 190,
+      "kwhNight": 60,
+      "priceDayA": 0.109,
+      "priceNightA": 0.096,
+      "charges": {
+        "energyDay": 20.71,
+        "energyNight": 5.76,
+        "fixed": 5.33,
+        "regulated": 11.01,
+        "misc": 0.68,
+        "municipal": 16.64,
+        "adjustments": 0,
+        "vat": 2.61
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 62.74,
+      "payment": {
+        "status": "paid",
+        "date": "2024-10-16"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "ab71f394-9150-4d0a-bc11-504aabb51c0c",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2024-11-02",
+      "dueDate": "2024-11-23",
+      "periodStart": "2024-09-24",
+      "periodEnd": "2024-10-27",
+      "kwh": 210,
+      "kwhDay": 157,
+      "kwhNight": 53,
+      "priceDayA": 0.158,
+      "priceNightA": 0.149,
+      "charges": {
+        "energyDay": 24.81,
+        "energyNight": 7.9,
+        "fixed": 5.5,
+        "regulated": 10.06,
+        "misc": 0.57,
+        "municipal": 17.16,
+        "adjustments": -1.64,
+        "vat": 2.83
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 67.19,
+      "payment": {
+        "status": "paid",
+        "date": "2024-11-05"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "118c9669-8ce8-46e5-9ca3-ecc82fd52014",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2024-12-05",
+      "dueDate": "2024-12-26",
+      "periodStart": "2024-10-27",
+      "periodEnd": "2024-11-26",
+      "kwh": 172,
+      "kwhDay": 119,
+      "kwhNight": 53,
+      "priceDayA": 0.167,
+      "priceNightA": 0.149,
+      "charges": {
+        "energyDay": 19.87,
+        "energyNight": 7.9,
+        "fixed": 5,
+        "regulated": 8.28,
+        "misc": 0.46,
+        "municipal": 15.6,
+        "adjustments": 0,
+        "vat": 2.49
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 59.6,
+      "payment": {
+        "status": "paid",
+        "date": "2024-12-15"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "dad61915-5216-414d-9d78-a4ae24d3ff06",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-01-01",
+      "dueDate": "2025-01-22",
+      "periodStart": "2024-11-26",
+      "periodEnd": "2024-12-26",
+      "kwh": 245,
+      "kwhDay": 177,
+      "kwhNight": 68,
+      "priceDayA": 0.199,
+      "priceNightA": 0.179,
+      "charges": {
+        "energyDay": 35.22,
+        "energyNight": 12.17,
+        "fixed": 5,
+        "regulated": 11.39,
+        "misc": 0.66,
+        "municipal": 15.6,
+        "adjustments": 0,
+        "vat": 3.87
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 83.91,
+      "payment": {
+        "status": "paid",
+        "date": "2025-01-09"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "53b59a25-8e3e-44b9-8208-92249d1c86ad",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-02-06",
+      "dueDate": "2025-02-27",
+      "periodStart": "2024-12-26",
+      "periodEnd": "2025-01-31",
+      "kwh": 358,
+      "kwhDay": 256,
+      "kwhNight": 102,
+      "priceDayA": 0.225,
+      "priceNightA": 0.209,
+      "charges": {
+        "energyDay": 57.6,
+        "energyNight": 21.32,
+        "fixed": 6,
+        "regulated": 14.48,
+        "misc": 0.97,
+        "municipal": 18.72,
+        "adjustments": 0,
+        "vat": 6.02
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 125.11,
+      "payment": {
+        "status": "paid",
+        "date": "2025-02-21"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "ad86c10b-bcab-47dd-8049-0f9593fc89e3",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΤΕΛΙΚΟΣ",
+      "issueDate": "2025-02-23",
+      "dueDate": "2025-03-16",
+      "periodStart": "2025-01-31",
+      "periodEnd": "2025-02-18",
+      "kwh": 139,
+      "kwhDay": 101,
+      "kwhNight": 38,
+      "priceDayA": 0.213,
+      "priceNightA": 0.181,
+      "charges": {
+        "energyDay": 21.51,
+        "energyNight": 6.88,
+        "fixed": 3,
+        "regulated": 7.28,
+        "misc": 0.38,
+        "municipal": 9.36,
+        "adjustments": 0,
+        "vat": 2.34
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 50.75,
+      "payment": {
+        "status": "paid",
+        "date": "2025-02-26"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "9871919f-14d1-425a-8eaa-57e49da9b7f4",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Heron",
+      "tariff": "Μπλε",
+      "billType": "ΤΕΛΙΚΟΣ",
+      "issueDate": "2025-03-13",
+      "dueDate": "2025-04-03",
+      "periodStart": "2025-02-18",
+      "periodEnd": "2025-03-08",
+      "kwh": 220,
+      "kwhDay": 148,
+      "kwhNight": 72,
+      "priceDayA": 0.091,
+      "priceNightA": 0.087,
+      "charges": {
+        "energyDay": 13.47,
+        "energyNight": 6.26,
+        "fixed": 3,
+        "regulated": 10.28,
+        "misc": 0.59,
+        "municipal": 9.36,
+        "adjustments": 0,
+        "vat": 2.02
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 44.98,
+      "payment": {
+        "status": "paid",
+        "date": "2025-03-27"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "7e8559c5-e7b0-4bae-a6cc-53394587ad95",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-04-16",
+      "dueDate": "2025-05-07",
+      "periodStart": "2025-03-08",
+      "periodEnd": "2025-04-08",
+      "kwh": 343,
+      "kwhDay": 243,
+      "kwhNight": 100,
+      "priceDayA": 0.098,
+      "priceNightA": 0.094,
+      "charges": {
+        "energyDay": 23.81,
+        "energyNight": 9.4,
+        "fixed": 5.17,
+        "regulated": 13.85,
+        "misc": 0.93,
+        "municipal": 16.12,
+        "adjustments": -1.66,
+        "vat": 3.09
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 70.71,
+      "payment": {
+        "status": "paid",
+        "date": "2025-04-28"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "948db448-d19b-459c-87a9-555ae73ab39b",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-05-12",
+      "dueDate": "2025-06-02",
+      "periodStart": "2025-04-08",
+      "periodEnd": "2025-05-06",
+      "kwh": 265,
+      "kwhDay": 171,
+      "kwhNight": 94,
+      "priceDayA": 0.096,
+      "priceNightA": 0.096,
+      "charges": {
+        "energyDay": 16.42,
+        "energyNight": 9.02,
+        "fixed": 4.67,
+        "regulated": 11.75,
+        "misc": 0.72,
+        "municipal": 14.56,
+        "adjustments": -1.27,
+        "vat": 2.48
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 58.35,
+      "payment": {
+        "status": "paid",
+        "date": "2025-05-21"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "985961fb-9fc1-485b-b4bc-25593bc293b5",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-06-18",
+      "dueDate": "2025-07-09",
+      "periodStart": "2025-05-06",
+      "periodEnd": "2025-06-06",
+      "kwh": 193,
+      "kwhDay": 142,
+      "kwhNight": 51,
+      "priceDayA": 0.101,
+      "priceNightA": 0.086,
+      "charges": {
+        "energyDay": 14.34,
+        "energyNight": 4.39,
+        "fixed": 5.17,
+        "regulated": 9.21,
+        "misc": 0.52,
+        "municipal": 16.12,
+        "adjustments": 0,
+        "vat": 2.02
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 51.77,
+      "payment": {
+        "status": "paid",
+        "date": "2025-07-02"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "5c336acf-fdd6-47f4-b25a-9d5e1af0be57",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-07-15",
+      "dueDate": "2025-08-05",
+      "periodStart": "2025-06-06",
+      "periodEnd": "2025-07-05",
+      "kwh": 206,
+      "kwhDay": 156,
+      "kwhNight": 50,
+      "priceDayA": 0.093,
+      "priceNightA": 0.09,
+      "charges": {
+        "energyDay": 14.51,
+        "energyNight": 4.5,
+        "fixed": 4.83,
+        "regulated": 9.32,
+        "misc": 0.56,
+        "municipal": 15.08,
+        "adjustments": 0,
+        "vat": 2.02
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 50.82,
+      "payment": {
+        "status": "paid",
+        "date": "2025-07-31"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "e1c268b3-8268-43c8-8372-468f27f06182",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΔΕΗ",
+      "tariff": "Κίτρινο",
+      "billType": "ΤΕΛΙΚΟΣ",
+      "issueDate": "2025-08-03",
+      "dueDate": "2025-08-24",
+      "periodStart": "2025-07-05",
+      "periodEnd": "2025-07-23",
+      "kwh": 183,
+      "kwhDay": 128,
+      "kwhNight": 55,
+      "priceDayA": 0.096,
+      "priceNightA": 0.088,
+      "charges": {
+        "energyDay": 12.29,
+        "energyNight": 4.84,
+        "fixed": 3,
+        "regulated": 8.54,
+        "misc": 0.49,
+        "municipal": 9.36,
+        "adjustments": 0,
+        "vat": 1.75
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 40.27,
+      "payment": {
+        "status": "paid",
+        "date": "2025-08-08"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "956a2a9e-536c-44c5-93dd-d601e5626f51",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Volton",
+      "tariff": "Κίτρινο",
+      "billType": "ΤΕΛΙΚΟΣ",
+      "issueDate": "2025-08-16",
+      "dueDate": "2025-09-06",
+      "periodStart": "2025-07-23",
+      "periodEnd": "2025-08-10",
+      "kwh": 182,
+      "kwhDay": 138,
+      "kwhNight": 44,
+      "priceDayA": 0.086,
+      "priceNightA": 0.083,
+      "charges": {
+        "energyDay": 11.87,
+        "energyNight": 3.65,
+        "fixed": 3,
+        "regulated": 8.38,
+        "misc": 0.49,
+        "municipal": 9.36,
+        "adjustments": 0,
+        "vat": 1.64
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 38.39,
+      "payment": {
+        "status": "paid",
+        "date": "2025-08-27"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "89d5d529-20c0-4898-80a9-2a714696ae05",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-09-18",
+      "dueDate": "2025-10-09",
+      "periodStart": "2025-08-10",
+      "periodEnd": "2025-09-08",
+      "kwh": 289,
+      "kwhDay": 188,
+      "kwhNight": 101,
+      "priceDayA": 0.161,
+      "priceNightA": 0.143,
+      "charges": {
+        "energyDay": 30.27,
+        "energyNight": 14.44,
+        "fixed": 4.83,
+        "regulated": 12.89,
+        "misc": 0.78,
+        "municipal": 15.08,
+        "adjustments": 0,
+        "vat": 3.79
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 82.08,
+      "payment": {
+        "status": "paid",
+        "date": "2025-10-02"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "d0e40797-2f61-4a54-add2-2140b7995bbd",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-10-25",
+      "dueDate": "2025-11-15",
+      "periodStart": "2025-09-08",
+      "periodEnd": "2025-10-14",
+      "kwh": 231,
+      "kwhDay": 158,
+      "kwhNight": 73,
+      "priceDayA": 0.162,
+      "priceNightA": 0.155,
+      "charges": {
+        "energyDay": 25.6,
+        "energyNight": 11.32,
+        "fixed": 6,
+        "regulated": 10.79,
+        "misc": 0.62,
+        "municipal": 18.72,
+        "adjustments": 0,
+        "vat": 3.26
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 76.31,
+      "payment": {
+        "status": "paid",
+        "date": "2025-11-07"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "98a75ac7-fb00-4336-a0e2-18cf3eabafa5",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-11-26",
+      "dueDate": "2025-12-17",
+      "periodStart": "2025-10-14",
+      "periodEnd": "2025-11-13",
+      "kwh": 218,
+      "kwhDay": 153,
+      "kwhNight": 65,
+      "priceDayA": 0.164,
+      "priceNightA": 0.148,
+      "charges": {
+        "energyDay": 25.09,
+        "energyNight": 9.62,
+        "fixed": 5,
+        "regulated": 9.81,
+        "misc": 0.59,
+        "municipal": 15.6,
+        "adjustments": -1.74,
+        "vat": 2.9
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 66.87,
+      "payment": {
+        "status": "paid",
+        "date": "2025-11-29"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "4d7a356f-d62a-4c4e-9254-33a4af4c2362",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2025-12-22",
+      "dueDate": "2026-01-12",
+      "periodStart": "2025-11-13",
+      "periodEnd": "2025-12-18",
+      "kwh": 303,
+      "kwhDay": 217,
+      "kwhNight": 86,
+      "priceDayA": 0.147,
+      "priceNightA": 0.129,
+      "charges": {
+        "energyDay": 31.9,
+        "energyNight": 11.09,
+        "fixed": 5.83,
+        "regulated": 12.97,
+        "misc": 0.82,
+        "municipal": 18.2,
+        "adjustments": 0,
+        "vat": 3.76
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 84.57,
+      "payment": {
+        "status": "paid",
+        "date": "2025-12-31"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "a68382ce-d3cb-406d-b05f-c4514b8d4806",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-01-25",
+      "dueDate": "2026-02-15",
+      "periodStart": "2025-12-18",
+      "periodEnd": "2026-01-17",
+      "kwh": 320,
+      "kwhDay": 230,
+      "kwhNight": 90,
+      "priceDayA": 0.154,
+      "priceNightA": 0.145,
+      "charges": {
+        "energyDay": 35.42,
+        "energyNight": 13.05,
+        "fixed": 5,
+        "regulated": 13.15,
+        "misc": 0.86,
+        "municipal": 15.6,
+        "adjustments": 0,
+        "vat": 4.05
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 87.13,
+      "payment": {
+        "status": "paid",
+        "date": "2026-02-11"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "5d6a1d82-dfd9-4627-a9e7-5b936ef6bc5c",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-02-27",
+      "dueDate": "2026-03-20",
+      "periodStart": "2026-01-17",
+      "periodEnd": "2026-02-22",
+      "kwh": 417,
+      "kwhDay": 323,
+      "kwhNight": 94,
+      "priceDayA": 0.14,
+      "priceNightA": 0.14,
+      "charges": {
+        "energyDay": 45.22,
+        "energyNight": 13.16,
+        "fixed": 6,
+        "regulated": 17.04,
+        "misc": 1.13,
+        "municipal": 18.72,
+        "adjustments": -2.92,
+        "vat": 4.78
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 103.13,
+      "payment": {
+        "status": "paid",
+        "date": "2026-03-11"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "23fc682e-87b1-4b3b-a54f-469c5b0ebddb",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-03-27",
+      "dueDate": "2026-04-17",
+      "periodStart": "2026-02-22",
+      "periodEnd": "2026-03-23",
+      "kwh": 323,
+      "kwhDay": 229,
+      "kwhNight": 94,
+      "priceDayA": 0.164,
+      "priceNightA": 0.142,
+      "charges": {
+        "energyDay": 37.56,
+        "energyNight": 13.35,
+        "fixed": 4.83,
+        "regulated": 14.2,
+        "misc": 0.87,
+        "municipal": 15.08,
+        "adjustments": 0,
+        "vat": 4.25
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 90.14,
+      "payment": {
+        "status": "paid",
+        "date": "2026-04-07"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "e008d60c-0596-4df1-bfe6-99439b7b42d2",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-04-28",
+      "dueDate": "2026-05-19",
+      "periodStart": "2026-03-23",
+      "periodEnd": "2026-04-18",
+      "kwh": 243,
+      "kwhDay": 169,
+      "kwhNight": 74,
+      "priceDayA": 0.15,
+      "priceNightA": 0.144,
+      "charges": {
+        "energyDay": 25.35,
+        "energyNight": 10.66,
+        "fixed": 4.33,
+        "regulated": 11.29,
+        "misc": 0.66,
+        "municipal": 13.52,
+        "adjustments": -1.8,
+        "vat": 3.03
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 67.04,
+      "payment": {
+        "status": "paid",
+        "date": "2026-05-10"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "3843a4db-6bbc-4cab-9ac7-5e3ee8b8bfef",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-05-29",
+      "dueDate": "2026-06-19",
+      "periodStart": "2026-04-18",
+      "periodEnd": "2026-05-16",
+      "kwh": 318,
+      "kwhDay": 212,
+      "kwhNight": 106,
+      "priceDayA": 0.158,
+      "priceNightA": 0.144,
+      "charges": {
+        "energyDay": 33.5,
+        "energyNight": 15.26,
+        "fixed": 4.67,
+        "regulated": 14.06,
+        "misc": 0.86,
+        "municipal": 14.56,
+        "adjustments": -2.44,
+        "vat": 3.95
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 84.42,
+      "payment": {
+        "status": "paid",
+        "date": "2026-06-09"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "cab64b2d-2171-4935-9a44-26e78ed64811",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-07-04",
+      "dueDate": "2026-07-25",
+      "periodStart": "2026-05-16",
+      "periodEnd": "2026-06-22",
+      "kwh": 268,
+      "kwhDay": 179,
+      "kwhNight": 89,
+      "priceDayA": 0.154,
+      "priceNightA": 0.132,
+      "charges": {
+        "energyDay": 27.57,
+        "energyNight": 11.75,
+        "fixed": 6.17,
+        "regulated": 11.3,
+        "misc": 0.72,
+        "municipal": 19.24,
+        "adjustments": -1.97,
+        "vat": 3.33
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 78.11,
+      "payment": {
+        "status": "paid",
+        "date": "2026-07-12"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "e7a1700c-2de9-4dbc-8107-979201a2d167",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-08-01",
+      "dueDate": "2026-08-22",
+      "periodStart": "2026-06-22",
+      "periodEnd": "2026-07-23",
+      "kwh": 261,
+      "kwhDay": 194,
+      "kwhNight": 67,
+      "priceDayA": 0.143,
+      "priceNightA": 0.133,
+      "charges": {
+        "energyDay": 27.74,
+        "energyNight": 8.91,
+        "fixed": 5.17,
+        "regulated": 11.72,
+        "misc": 0.7,
+        "municipal": 16.12,
+        "adjustments": 0,
+        "vat": 3.25
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 73.61,
+      "payment": {
+        "status": "paid",
+        "date": "2026-08-18"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "736cd120-26ce-465c-9f31-d2e338ca2985",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Elpedison",
+      "tariff": "Πράσινο",
+      "billType": "ΤΕΛΙΚΟΣ",
+      "issueDate": "2026-08-31",
+      "dueDate": "2026-09-21",
+      "periodStart": "2026-07-23",
+      "periodEnd": "2026-08-19",
+      "kwh": 282,
+      "kwhDay": 199,
+      "kwhNight": 83,
+      "priceDayA": 0.152,
+      "priceNightA": 0.129,
+      "charges": {
+        "energyDay": 30.25,
+        "energyNight": 10.71,
+        "fixed": 4.5,
+        "regulated": 11.95,
+        "misc": 0.76,
+        "municipal": 14.04,
+        "adjustments": 0,
+        "vat": 3.49
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 75.7,
+      "payment": {
+        "status": "paid",
+        "date": "2026-09-13"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "70f16449-03a7-4909-8d28-0ca708a4cc60",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Protergia",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-09-14",
+      "dueDate": "2026-10-05",
+      "periodStart": "2026-08-19",
+      "periodEnd": "2026-09-06",
+      "kwh": 140,
+      "kwhDay": 105,
+      "kwhNight": 35,
+      "priceDayA": 0.12,
+      "priceNightA": 0.118,
+      "charges": {
+        "energyDay": 12.6,
+        "energyNight": 4.13,
+        "fixed": 3,
+        "regulated": 6.9,
+        "misc": 0.38,
+        "municipal": 9.36,
+        "adjustments": 0,
+        "vat": 1.62
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 37.99,
+      "payment": {
+        "status": "paid",
+        "date": "2026-09-17"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "93263005-d33f-4ce1-9d43-7de2de3c4817",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Protergia",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-10-19",
+      "dueDate": "2026-11-09",
+      "periodStart": "2026-09-06",
+      "periodEnd": "2026-10-08",
+      "kwh": 226,
+      "kwhDay": 162,
+      "kwhNight": 64,
+      "priceDayA": 0.129,
+      "priceNightA": 0.121,
+      "charges": {
+        "energyDay": 20.9,
+        "energyNight": 7.74,
+        "fixed": 5.33,
+        "regulated": 9.8,
+        "misc": 0.61,
+        "municipal": 16.64,
+        "adjustments": -1.43,
+        "vat": 2.58
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 62.17,
+      "payment": {
+        "status": "paid",
+        "date": "2026-10-25"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "8e2401bd-ad9a-4b8c-97bf-13b0ce4e8a94",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Protergia",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-11-16",
+      "dueDate": "2026-12-07",
+      "periodStart": "2026-10-08",
+      "periodEnd": "2026-11-08",
+      "kwh": 266,
+      "kwhDay": 182,
+      "kwhNight": 84,
+      "priceDayA": 0.121,
+      "priceNightA": 0.115,
+      "charges": {
+        "energyDay": 22.02,
+        "energyNight": 9.66,
+        "fixed": 5.17,
+        "regulated": 11.46,
+        "misc": 0.72,
+        "municipal": 16.12,
+        "adjustments": 0,
+        "vat": 2.94
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 68.09,
+      "payment": {
+        "status": "paid",
+        "date": "2026-11-24"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "dc7063af-9113-40fa-8ea6-7e12463289ce",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "Protergia",
+      "tariff": "Κίτρινο",
+      "billType": "ΕΚΚΑΘΑΡΙΣΤΙΚΟΣ",
+      "issueDate": "2026-12-20",
+      "dueDate": "2027-01-10",
+      "periodStart": "2026-11-08",
+      "periodEnd": "2026-12-08",
+      "kwh": 245,
+      "kwhDay": 188,
+      "kwhNight": 57,
+      "priceDayA": 0.113,
+      "priceNightA": 0.103,
+      "charges": {
+        "energyDay": 21.24,
+        "energyNight": 5.87,
+        "fixed": 5,
+        "regulated": 10.82,
+        "misc": 0.66,
+        "municipal": 15.6,
+        "adjustments": 0,
+        "vat": 2.62
+      },
+      "deposit": 0,
+      "balance": 0,
+      "total": 61.81,
+      "payment": {
+        "status": "unpaid"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "water": [
+    {
+      "id": "8239338c-5330-42c1-b942-8d39b61493a8",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΕΥΔΑΠ",
+      "issueDate": "2025-03-20",
+      "periodStart": "2024-12-14",
+      "periodEnd": "2025-03-10",
+      "m3": 27,
+      "charges": {
+        "tierA": 5.04,
+        "tierB": 8.45,
+        "fixed": 2.92,
+        "sewage": 10.12,
+        "other": 0,
+        "vatReduced": 1.75,
+        "vatStandard": 3.13,
+        "fees": 0
+      },
+      "total": 31.41,
+      "payment": {
+        "status": "paid",
+        "date": "2025-03-28"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "efd5e47f-4141-4715-8a82-6223bde029a4",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΕΥΔΑΠ",
+      "issueDate": "2025-06-07",
+      "periodStart": "2025-03-11",
+      "periodEnd": "2025-05-29",
+      "m3": 20,
+      "charges": {
+        "tierA": 4.68,
+        "tierB": 4.55,
+        "fixed": 2.69,
+        "sewage": 6.92,
+        "other": 0,
+        "vatReduced": 1.2,
+        "vatStandard": 2.31,
+        "fees": 0
+      },
+      "total": 22.35,
+      "payment": {
+        "status": "paid",
+        "date": "2025-06-30"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "2d007f9c-a586-4e08-a2e1-a4a96fd4183f",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΕΥΔΑΠ",
+      "issueDate": "2025-09-03",
+      "periodStart": "2025-05-30",
+      "periodEnd": "2025-08-28",
+      "m3": 22,
+      "charges": {
+        "tierA": 5.4,
+        "tierB": 4.55,
+        "fixed": 3.06,
+        "sewage": 7.46,
+        "other": 0,
+        "vatReduced": 1.29,
+        "vatStandard": 2.52,
+        "fees": 0
+      },
+      "total": 24.28,
+      "payment": {
+        "status": "paid",
+        "date": "2025-09-16"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "e14496eb-a0f4-4c0c-8a4c-7909d53e7360",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΕΥΔΑΠ",
+      "issueDate": "2025-12-24",
+      "periodStart": "2025-08-29",
+      "periodEnd": "2025-12-13",
+      "m3": 28,
+      "charges": {
+        "tierA": 6.48,
+        "tierB": 6.5,
+        "fixed": 3.6,
+        "sewage": 9.74,
+        "other": 0,
+        "vatReduced": 1.69,
+        "vatStandard": 3.2,
+        "fees": 0
+      },
+      "total": 31.21,
+      "payment": {
+        "status": "paid",
+        "date": "2026-01-07"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "6aea2bef-93d2-4885-b40f-6de5cb66f5fa",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΕΥΔΑΠ",
+      "issueDate": "2026-04-28",
+      "periodStart": "2025-12-14",
+      "periodEnd": "2026-04-23",
+      "m3": 44,
+      "charges": {
+        "tierA": 7.92,
+        "tierB": 14.3,
+        "fixed": 4.42,
+        "sewage": 16.67,
+        "other": 0,
+        "vatReduced": 2.89,
+        "vatStandard": 5.06,
+        "fees": 0
+      },
+      "total": 51.26,
+      "payment": {
+        "status": "paid",
+        "date": "2026-05-22"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "8d2ef93b-3b13-440f-a0cb-66c3264f1ce8",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΕΥΔΑΠ",
+      "issueDate": "2026-07-19",
+      "periodStart": "2026-04-24",
+      "periodEnd": "2026-07-11",
+      "m3": 27,
+      "charges": {
+        "tierA": 4.68,
+        "tierB": 9.1,
+        "fixed": 2.65,
+        "sewage": 10.34,
+        "other": 0,
+        "vatReduced": 1.79,
+        "vatStandard": 3.12,
+        "fees": 0
+      },
+      "total": 31.68,
+      "payment": {
+        "status": "paid",
+        "date": "2026-08-02"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "bfbd5363-a73f-4de7-99ee-517047d4d03d",
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308",
+      "supplier": "ΕΥΔΑΠ",
+      "issueDate": "2026-10-25",
+      "periodStart": "2026-07-12",
+      "periodEnd": "2026-10-19",
+      "m3": 31,
+      "charges": {
+        "tierA": 6.12,
+        "tierB": 9.1,
+        "fixed": 3.37,
+        "sewage": 11.42,
+        "other": 0,
+        "vatReduced": 1.98,
+        "vatStandard": 3.55,
+        "fees": 0
+      },
+      "total": 35.54,
+      "payment": {
+        "status": "paid",
+        "date": "2026-11-07"
+      },
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "fuel": [
+    {
+      "id": "0704daf2-17f1-43bf-b5ae-13204032ff83",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2024-08-26",
+      "station": "ΕΚΟ",
+      "litres": 41.71,
+      "octane": 95,
+      "pricePerLitre": 1.793,
+      "total": 74.79,
+      "tripKm": 623,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "802aeb77-e319-491b-b11f-473d023d3df1",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2024-10-03",
+      "station": "ΕΚΟ",
+      "litres": 39.68,
+      "octane": 95,
+      "pricePerLitre": 1.722,
+      "total": 68.33,
+      "tripKm": 558,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "c827cec0-7f3f-481d-b34c-eef01de824b0",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2024-11-05",
+      "station": "Aegean",
+      "litres": 26.21,
+      "octane": 95,
+      "pricePerLitre": 1.775,
+      "total": 46.52,
+      "tripKm": 373,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "b7b7bf4d-0332-44af-aedb-81cbced6b0dc",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2024-12-21",
+      "station": "ΕΚΟ",
+      "litres": 30.53,
+      "octane": 95,
+      "pricePerLitre": 1.805,
+      "total": 55.11,
+      "tripKm": 441,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "dc938c3d-80da-42f8-9879-d6416823f804",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-01-20",
+      "station": "Avin",
+      "litres": 25.24,
+      "octane": 95,
+      "pricePerLitre": 1.713,
+      "total": 43.24,
+      "tripKm": 366,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "ebc5ac2c-0feb-49d4-a912-1e2e152333c6",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-01-25",
+      "station": "Avin",
+      "litres": 27.12,
+      "octane": 95,
+      "pricePerLitre": 1.791,
+      "total": 48.57,
+      "tripKm": 440,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "b2aca3ba-5294-44c4-aa71-db8d44b1d627",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-02-03",
+      "station": "BP",
+      "litres": 31.86,
+      "octane": 95,
+      "pricePerLitre": 1.747,
+      "total": 55.66,
+      "tripKm": 487,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "2ec952ee-f435-41f9-8e74-da1583c6d504",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-02-28",
+      "station": "Avin",
+      "litres": 33.92,
+      "octane": 95,
+      "pricePerLitre": 1.739,
+      "total": 58.99,
+      "tripKm": 447,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "1e52c2c2-682a-41d5-afe0-c2d03aa3fa18",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-04-02",
+      "station": "Avin",
+      "litres": 29.9,
+      "octane": 95,
+      "pricePerLitre": 1.671,
+      "total": 49.96,
+      "tripKm": 443,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "bdde0539-0483-428b-bb1a-6463b3c1ed97",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-05-21",
+      "station": "Revoil",
+      "litres": 33.74,
+      "octane": 95,
+      "pricePerLitre": 1.708,
+      "total": 57.63,
+      "tripKm": 463,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "53b8b708-b7f4-497c-91f6-7604102a79e1",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-06-09",
+      "station": "ΕΚΟ",
+      "litres": 35.53,
+      "octane": 95,
+      "pricePerLitre": 1.705,
+      "total": 60.58,
+      "tripKm": 497,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "b8f9deba-32bd-480a-b2fa-44a87af89f2b",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-06-30",
+      "station": "Revoil",
+      "litres": 28.15,
+      "octane": 95,
+      "pricePerLitre": 1.665,
+      "total": 46.87,
+      "tripKm": 371,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "a29e9fb7-d635-4510-af96-36d70411cca3",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-07-06",
+      "station": "Avin",
+      "litres": 24.42,
+      "octane": 95,
+      "pricePerLitre": 1.676,
+      "total": 40.93,
+      "tripKm": 351,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "e29f6a07-9a38-4214-88e0-f68bf040dccd",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-07-21",
+      "station": "Avin",
+      "litres": 31.61,
+      "octane": 95,
+      "pricePerLitre": 1.606,
+      "total": 50.77,
+      "tripKm": 483,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "8d84abd9-5ba0-42a2-bd0a-98aee127e511",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-08-02",
+      "station": "Shell",
+      "litres": 41.89,
+      "octane": 95,
+      "pricePerLitre": 1.766,
+      "total": 73.98,
+      "tripKm": 603,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "a9a915a0-4ffb-420d-b46a-c201a64f7211",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-08-29",
+      "station": "Shell",
+      "litres": 27.31,
+      "octane": 95,
+      "pricePerLitre": 1.616,
+      "total": 44.13,
+      "tripKm": 361,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "3099cd77-0584-4272-8aea-8dffb4ab3874",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-10-21",
+      "station": "Avin",
+      "litres": 38.21,
+      "octane": 95,
+      "pricePerLitre": 1.668,
+      "total": 63.73,
+      "tripKm": 635,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "d4a98610-fc7e-40cb-8a9d-7f249c2e8172",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-11-07",
+      "station": "Shell",
+      "litres": 34.86,
+      "octane": 95,
+      "pricePerLitre": 1.655,
+      "total": 57.69,
+      "tripKm": 477,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "22e5801d-98ad-4c91-8f56-65c7e092ad05",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-11-30",
+      "station": "Shell",
+      "litres": 27.49,
+      "octane": 95,
+      "pricePerLitre": 1.699,
+      "total": 46.71,
+      "tripKm": 405,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "2fc95b1f-9bb9-4d17-b903-69fa3779d6d8",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2025-12-19",
+      "station": "Aegean",
+      "litres": 28.39,
+      "octane": 95,
+      "pricePerLitre": 1.715,
+      "total": 48.69,
+      "tripKm": 393,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "dd87fb78-80b0-4eec-9071-36fb0d3993fa",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-01-07",
+      "station": "Revoil",
+      "litres": 33.54,
+      "octane": 95,
+      "pricePerLitre": 1.686,
+      "total": 56.55,
+      "tripKm": 465,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "424d94d7-8b1e-48da-abcf-6a4e0c0c2229",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-01-21",
+      "station": "ΕΚΟ",
+      "litres": 36.09,
+      "octane": 95,
+      "pricePerLitre": 1.666,
+      "total": 60.13,
+      "tripKm": 564,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "f90b0aac-d1b9-42c3-98d9-5142f7a0d5bb",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-02-11",
+      "station": "Avin",
+      "litres": 24.84,
+      "octane": 95,
+      "pricePerLitre": 1.621,
+      "total": 40.27,
+      "tripKm": 356,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "77303d2d-baff-4d98-8821-df26bbf27afa",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-02-16",
+      "station": "Aegean",
+      "litres": 26.14,
+      "octane": 95,
+      "pricePerLitre": 1.744,
+      "total": 45.59,
+      "tripKm": 383,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "eefcb96c-e762-4f74-8630-38d16720d5bf",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-02-21",
+      "station": "ΕΚΟ",
+      "litres": 34.35,
+      "octane": 95,
+      "pricePerLitre": 1.612,
+      "total": 55.37,
+      "tripKm": 486,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "4b43bcbd-9008-497d-b5c9-300b1d0831ee",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-03-09",
+      "station": "Shell",
+      "litres": 26.23,
+      "octane": 95,
+      "pricePerLitre": 1.678,
+      "total": 44.01,
+      "tripKm": 383,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "caf9018c-a49c-4060-b31f-f5a0c78eaa46",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-03-18",
+      "station": "Aegean",
+      "litres": 30.29,
+      "octane": 95,
+      "pricePerLitre": 1.589,
+      "total": 48.13,
+      "tripKm": 412,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "96bdf496-2277-4531-a32e-5799fb44e9ef",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-04-11",
+      "station": "ΕΚΟ",
+      "litres": 29.8,
+      "octane": 95,
+      "pricePerLitre": 1.631,
+      "total": 48.6,
+      "tripKm": 446,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "eabb52c2-0511-4efe-a59c-401753916b26",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-04-23",
+      "station": "BP",
+      "litres": 29.64,
+      "octane": 95,
+      "pricePerLitre": 1.805,
+      "total": 53.5,
+      "tripKm": 430,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "657bca16-44ba-4413-83c3-9d24ba50fa3a",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-05-21",
+      "station": "BP",
+      "litres": 26.08,
+      "octane": 95,
+      "pricePerLitre": 1.996,
+      "total": 52.06,
+      "tripKm": 385,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "a58d0b06-2728-424f-8db4-00dba89b9c58",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-06-02",
+      "station": "ΕΚΟ",
+      "litres": 34.92,
+      "octane": 95,
+      "pricePerLitre": 2.027,
+      "total": 70.78,
+      "tripKm": 460,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "de75aa7b-216b-4f79-bd24-5c6ebcb0acb4",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-06-07",
+      "station": "Revoil",
+      "litres": 32.48,
+      "octane": 95,
+      "pricePerLitre": 1.983,
+      "total": 64.41,
+      "tripKm": 497,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "5f460ada-2b43-43a3-a997-c3f2083bb175",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-06-12",
+      "station": "ΕΚΟ",
+      "litres": 34.84,
+      "octane": 95,
+      "pricePerLitre": 2.013,
+      "total": 70.13,
+      "tripKm": 577,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "cc1bfc67-fb6c-4d79-ab50-f2695a8ff438",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-06-22",
+      "station": "BP",
+      "litres": 38.48,
+      "octane": 95,
+      "pricePerLitre": 1.985,
+      "total": 76.38,
+      "tripKm": 586,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "0f1f249c-6727-49f6-aa4a-95ad30adfe8c",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-07-05",
+      "station": "BP",
+      "litres": 27.46,
+      "octane": 95,
+      "pricePerLitre": 1.89,
+      "total": 51.9,
+      "tripKm": 365,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "a093c0ab-b398-4db8-9d86-a26ef50e5dab",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-07-20",
+      "station": "Avin",
+      "litres": 40.69,
+      "octane": 95,
+      "pricePerLitre": 1.952,
+      "total": 79.43,
+      "tripKm": 583,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "9bb472f4-fdd1-45fa-a9dc-34ea48e76d9e",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-08-01",
+      "station": "Shell",
+      "litres": 31.59,
+      "octane": 95,
+      "pricePerLitre": 1.871,
+      "total": 59.1,
+      "tripKm": 449,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "7edd156c-e3d7-492e-b541-7df5b5e298eb",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-08-22",
+      "station": "ΕΚΟ",
+      "litres": 34.63,
+      "octane": 95,
+      "pricePerLitre": 1.892,
+      "total": 65.52,
+      "tripKm": 465,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "7baeef16-f4f7-4823-ad56-b79494a6733c",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-09-27",
+      "station": "Avin",
+      "litres": 26.94,
+      "octane": 95,
+      "pricePerLitre": 2.089,
+      "total": 56.28,
+      "tripKm": 370,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "4ae19a39-7ee7-4a72-a44b-f14603a1ca01",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-10-08",
+      "station": "BP",
+      "litres": 31.35,
+      "octane": 95,
+      "pricePerLitre": 1.962,
+      "total": 61.51,
+      "tripKm": 443,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "5268f52f-6a6c-4c3d-bf28-de49d2290564",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-10-31",
+      "station": "Shell",
+      "litres": 40.12,
+      "octane": 95,
+      "pricePerLitre": 2.134,
+      "total": 85.62,
+      "tripKm": 568,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "4cf94ffb-f709-4d28-abc6-d9cd8e2f352a",
+      "vehicleId": "734a7eb0-751f-4950-98ef-04d676306802",
+      "date": "2026-12-01",
+      "station": "Revoil",
+      "litres": 26.96,
+      "octane": 95,
+      "pricePerLitre": 2.1,
+      "total": 56.62,
+      "source": {
+        "kind": "manual"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "kind": "internet",
+      "name": "Οπτική ίνα",
+      "provider": "Nova",
+      "plan": "Fiber 200",
+      "monthlyAmount": 27.9,
+      "billingDay": 5,
+      "autopay": true,
+      "propertyId": "20095895-4b0e-460a-a00b-64a1ae819308"
+    },
+    {
+      "id": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "kind": "mobile",
+      "name": "Κινητό",
+      "provider": "Cosmote",
+      "plan": "Unlimited",
+      "monthlyAmount": 19.9,
+      "billingDay": 5,
+      "autopay": true
+    }
+  ],
+  "telecom": [
+    {
+      "id": "33e08566-7742-4abf-becb-cd8e174c31d6",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2025-07-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-07-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "57fbacb0-1b22-4a19-8571-34bf24a56895",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2025-08-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-08-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "dae1b6e8-11d6-4cac-85a2-edcb06184dc2",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2025-09-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-09-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "22f1f44a-732e-49a0-a38d-e6246bdb3db0",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2025-10-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-10-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "1eb9c9e1-412c-4dae-91d0-a429f6c8712f",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2025-11-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-11-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "1c8733a9-7d8d-46c5-8eac-42b23a688b2a",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2025-12-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-12-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "f236250f-d715-4968-8d5a-ddfe2520f47b",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-01-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-01-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "b422c889-da15-4218-a245-77fb15731a96",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-02-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-02-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "55313827-7359-49bc-a523-3d6bb85c322e",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-03-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-03-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "6f74c818-11fb-4b78-8cb7-97cdefc9cb38",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-04-05",
+      "amount": 29.08,
+      "payment": {
+        "status": "paid",
+        "date": "2026-04-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "690b1631-6412-41a5-bef6-e904a450a1c5",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-05-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-05-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "bfe7ce6f-eb85-4eb1-9100-a4171537c687",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-06-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-06-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "a84210d6-aca6-43e6-882e-1d099fcbcbce",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-07-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-07-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "acedf601-72c8-4b11-8422-eb8772e8743d",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-08-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-08-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "9944c9e6-9d7b-44ea-a51e-c7fd94a83c07",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-09-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-09-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "de02e005-03f9-4f50-99d0-5c545991e23f",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-10-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-10-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "02246332-afaf-4173-be0a-9486e7a561c1",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-11-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-11-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "9f0c36b7-dbb9-442e-8673-56ef3f350786",
+      "subscriptionId": "33f66c57-2fee-4a5f-954d-ff1cbdd12e17",
+      "issueDate": "2026-12-05",
+      "amount": 27.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-12-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "09853549-2456-47a6-ad65-f27c728f82e9",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2025-07-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-07-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "473fd686-212f-4f20-946d-8d409f6d01e6",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2025-08-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-08-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "92c7c670-0e59-4aeb-8d94-a5b8300bc8f9",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2025-09-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-09-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "4bab12a0-bf59-4d57-a3fa-7f1071dc9b7d",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2025-10-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-10-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "928ae004-866f-4886-a11f-7141aad0b2f5",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2025-11-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-11-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "e4997eb3-3362-4d24-9a7f-d153ab872310",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2025-12-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2025-12-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "51ed5cce-f288-4b06-8cc1-e9d97abc25fc",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-01-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-01-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "352d9ad1-c671-40b9-98d8-49d1e00907fc",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-02-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-02-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "70f7841d-7b43-4d41-bbe8-d6154a76acae",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-03-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-03-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "d6ac2859-906f-46c2-bf97-51368c2ac7fb",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-04-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-04-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "c2ba6278-2d6f-4db2-943a-486f38095be2",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-05-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-05-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "c3f5445b-c974-412f-9318-07c1a6b8d02e",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-06-05",
+      "amount": 21.08,
+      "payment": {
+        "status": "paid",
+        "date": "2026-06-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "754b9b8c-4a72-4590-876f-2bd61d0879fd",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-07-05",
+      "amount": 23.67,
+      "payment": {
+        "status": "paid",
+        "date": "2026-07-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "4a20f3c5-7e74-4ad3-b2bb-82912651fee5",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-08-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-08-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "3a0d9382-3a45-4307-b3eb-72544f51c8c1",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-09-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-09-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "11f75a3f-4181-4d23-836b-805a46a6682c",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-10-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-10-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "74c81999-60db-43f2-a92f-09fdd6dfad6a",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-11-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-11-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "32a9c5c4-15e2-4420-abc9-080fb403e459",
+      "subscriptionId": "dd751763-d11f-4a8e-b091-169c6ee7f141",
+      "issueDate": "2026-12-05",
+      "amount": 19.9,
+      "payment": {
+        "status": "paid",
+        "date": "2026-12-20"
+      },
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    }
+  ]
+}
