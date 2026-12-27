@@ -72,3 +72,7 @@ The Greek text is the key: `tr('Πάγιο')`. The English is in `src/core/en.ts
 - **Estimated (ΕΝΑΝΤΙ) bills** are not counted in the statistics, because the next settled bill covers the same period.
 - **Monthly charts** spread each bill over the days it covers. Months with partial data are faded.
 - **Fuel consumption** is the litres of a refuel divided by the km until the next one. A top-up without km counts together with the refuel before it.
+
+## License
+
+[MIT](LICENSE)
