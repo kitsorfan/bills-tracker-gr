@@ -46,4 +46,4 @@
 
 ## Άδεια χρήσης
 
-[MIT](LICENSE)
+[MIT](LICENSE) © Kitsos Orfanopoulos, [www.kitsorfan.com](https://www.kitsorfan.com)

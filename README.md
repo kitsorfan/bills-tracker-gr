@@ -75,4 +75,4 @@ The Greek text is the key: `tr('Πάγιο')`. The English is in `src/core/en.ts
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © Kitsos Orfanopoulos, [www.kitsorfan.com](https://www.kitsorfan.com)
